@@ -1,0 +1,27 @@
+Provenance
+
+This repository preserves one file, copied unchanged, from the Linux kernel:
+
+  arch/arm64/boot/dts/qcom/sm8550-samsung-q5q.dts
+
+Upstream project : Linux kernel, https://github.com/torvalds/linux
+Upstream file    : https://github.com/torvalds/linux/blob/master/arch/arm64/boot/dts/qcom/sm8550-samsung-q5q.dts
+Git blob SHA     : bf0b16d690e6b5519e2a2527bc48026fec9b01aa
+Last commit that touched the file:
+  bbc442a64823f1483177b387ca5fc06c563b2e2f
+  "arm64: dts: qcom: sm8550: Move PCIe phy and GPIOs to root port node"
+  Krishna Chaitanya Chundru, 2026-09-28
+Fetched          : 2026-12-18 from branch master (kernel HEAD 93204efc930bd7e1d6c4ac323e77b7d1bd856023)
+SHA-256          : 1419c3ef1d0f7f434c95aa8103650e7946bae0b09c89cc0fb2d770e5a12fdaca
+Size             : 14,763 bytes, 612 lines
+
+Licensing
+
+- The upstream Linux kernel is released under GPL-2.0 (with the Linux syscall
+  note). Device tree sources in the kernel carry their own permissive license,
+  declared per file by an SPDX identifier.
+- This file declares "SPDX-License-Identifier: BSD-3-Clause", so it is
+  redistributed here under BSD-3-Clause (see LICENSE), with its copyright
+  notices kept intact.
+- No modification was made to the file. The README, NOTICE and this file's
+  packaging are the only additions.
